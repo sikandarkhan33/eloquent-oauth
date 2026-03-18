@@ -1,4 +1,1 @@
-/vendor
-composer.phar
-composer.lock
-.DS_Store
+Nothing needs to be added to .gitignore since only a source file (login.html) was added and there are no build artifacts, dependencies, or temporary files in the changes.
